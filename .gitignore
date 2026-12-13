@@ -1,0 +1,63 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Local agent, cloud, and editor configuration
+.agents/
+.aws/
+.codex/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.Python
+build/
+dist/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+coverage.xml
+.coverage
+htmlcov/
+
+# Jupyter and IPython local state
+.ipynb_checkpoints/
+.jupyter/
+
+# Data-processing and experiment outputs
+data/images/
+notebooks/**/outputs/
+*.log
+
+# Generated media and model artifacts
+models/
+*.pkl
+*.joblib
+*.keras
+*.h5
+*.onnx
+*.pt
+*.pth
+*.npz
+*.mp3
+*.mp4
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
